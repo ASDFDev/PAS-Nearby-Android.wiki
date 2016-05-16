@@ -17,3 +17,7 @@ The Nearby for ATS project will use the (ATS Native UI)[https://github.com/HexGa
 - The student does not submit the code for multiple accounts
 
 It is critical that any sent/received values are encrypted to prevent any possible sniffing by another device. 
+
+As the range of a device's speakers are limited, student devices will also be able to broadcast the code received, immediately after successfully submitting it. However, they will not be able to submit another code within the 20 minute cool-down, determined and timed by a proxy server. 
+
+# Graphical Flow
