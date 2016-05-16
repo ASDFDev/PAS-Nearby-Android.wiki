@@ -10,7 +10,7 @@ The Nearby for ATS project mainly uses the basic concept of sound to verify a st
 
 # Process
 
-The Nearby for ATS project will use the (ATS Native UI)[https://github.com/HexGate/ATS_NativeUI] project as a base. The student will be required to sign into their SPICE account, and go through both the presence verification system and unique device ID checker on a proxy server to be able to submit the code received by the lecturer device. This is done so that:
+The Nearby for ATS project will use the [ATS Native UI](https://github.com/HexGate/ATS_NativeUI) project as a base. The student will be required to sign into their SPICE account, and go through both the presence verification system and unique device ID checker on a proxy server to be able to submit the code received by the lecturer device. This is done so that:
 
 - The student does not physically receives the code in readable form
 - The student is physically present
@@ -20,4 +20,4 @@ It is critical that any sent/received values are encrypted to prevent any possib
 
 As the range of a device's speakers are limited, student devices will also be able to broadcast the code received, immediately after successfully submitting it. However, they will not be able to submit another code within the 20 minute cool-down, determined and timed by a proxy server. 
 
-# Graphical Flow
+# [Graphical Flow](https://file.io/cOah5H)
