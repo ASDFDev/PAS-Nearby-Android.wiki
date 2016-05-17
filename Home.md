@@ -2,7 +2,7 @@ Welcome to the Nearby for ATS wiki. In this wiki you will find the necessary inf
 
 # Summary
 
-The Nearby for ATS project was created to add a pre-submission presence check for the SP ATS system. At the time of writing, the SP ATS has no system in place to verify the physical presence of students submitting their attendance code. As such, it is highly possible for students to mark their attendance despite not being in class. While there are rules in place to prevent such incidents from occurring, they are not strictly enforced most of the time. 
+The Nearby for ATS project was created to add a pre-submission presence check for the SP ATS system. At the time of writing, the SP ATS has no system in place to verify the physical presence of students submitting their attendance code. As such, it is highly possible for students to mark their attendance despite not being in class. While there are rules in place to prevent such incidents from occurring, they are not strictly enforced most of the time. The system utilises Google's new [Nearby API](https://developers.google.com/nearby/) and its ultrasound feature. 
 
 # Concepts
 
@@ -10,7 +10,7 @@ The Nearby for ATS project mainly uses the basic concept of sound to verify a st
 
 # Process
 
-The Nearby for ATS project will use the [ATS Native UI](https://github.com/HexGate/ATS_NativeUI) project as a base. The student will be required to sign into their SPICE account, and go through both the presence verification system and unique device ID checker on a proxy server to be able to submit the code received by the lecturer device. This is done so that:
+The Nearby for ATS project will use the [ATS Native UI](https://github.com/HexGate/ATS_NativeUI) project as a base. The student will be required to sign into their SPICE account, and go through both the [Nearby API](https://developers.google.com/nearby/) presence verification system and unique device ID checker on a proxy server to be able to submit the code received by the lecturer device. This is done so that:
 
 - The student does not physically receives the code in readable form
 - The student is physically present
