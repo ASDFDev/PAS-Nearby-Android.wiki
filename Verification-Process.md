@@ -1,4 +1,4 @@
-# Graphical flow for the Nearby with ATS verification process
+## Graphical flow for the Nearby with ATS verification process
 
 ![Stage 1: Lecturer generates code](http://i.imgur.com/wgbcpR1.png)
 
