@@ -1,4 +1,4 @@
-# Alternate solutions with the Nearby API/Ultrasound
+## Alternate solutions with the Nearby API/Ultrasound
 
 1. **Check physical presence using other student devices:** The ATS app will scan and check for devices that are logged in. After a lecturer device and _n_ number of student devices are found, the ATS app will then send the attendance code to the ATS servers. 
 
