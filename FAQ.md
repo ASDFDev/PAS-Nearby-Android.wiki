@@ -2,7 +2,7 @@
 
 ### Does ultrasound hurt my ears?
 
-Google's Nearby API's ultrasound currently uses frequencies between 20kHz and 22kHz, which is also widely supported on most devices' microphones and speakers. Scientifically speaking, the human ear can only hear up to 20kHz. Our hearing degrades as we age, which means that the value decreases. This thus makes the audio signals inaudible, and safe to use. 
+Google's Nearby API's ultrasound currently uses frequencies between 17kHz and 18kHz, which is also widely supported on most devices' microphones and speakers. The human ear can only hear up to 20kHz, however, hearing degrades as we age, which means that the value decreases. This thus makes the audio signals inaudible, and safe to use. 
 
 ### Do other sounds affect ultrasound operations?
 
