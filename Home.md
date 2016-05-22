@@ -6,7 +6,7 @@ The Nearby for ATS project was created to add a pre-submission presence check fo
 
 # Concepts
 
-The Nearby for ATS project mainly uses the basic concept of sound to verify a student's presence. In this case, ultrasonic sound is used, as it is inaudible to the human ear, and cannot be easily replicated. As a student has to be in the classroom to be considered 'present', this takes their own mobile device and turns it into a unique token that receives and/or broadcasts the ultrasonic signals and turns them into readable values for the app to process. These values can either be the attendance code, authentication code, or two-factor authentication code. Due to the nature of classrooms, these ultrasonic signals should not be able to be 'listened to' by a receiving device outside the classroom, making this a very effective method for verifying a student's presence. 
+The Nearby for ATS project mainly uses the basic concept of sound to verify a student's presence. In this case, near-ultrasound is used, as it is inaudible to the human ear, and cannot be easily replicated. As a student has to be in the classroom to be considered 'present', this takes their own mobile device and turns it into a unique token that receives and/or broadcasts the near-ultrasound signals and turns them into readable values for the app to process. These values can either be the attendance code, authentication code, or two-factor authentication code. Due to the nature of classrooms, these near-ultrasound signals should not be able to be 'listened to' by a receiving device outside the classroom, making this a very effective method for verifying a student's presence. 
 
 # Process
 
